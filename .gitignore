@@ -1,0 +1,13 @@
+bower_components/
+node_modules/
+.pulp-cache/
+/output/
+.psc*
+.purs*
+.psa*
+.spago
+yarn-error.log
+package-lock.json
+
+# temporary enabled
+docs-dev/*
